@@ -1,0 +1,152 @@
+.tva_download_action {
+	display: inline-block;
+	*display: inline;
+	vertical-align: top;
+}
+
+.tva_download_icon::before {
+	content: "\2B73";
+}
+
+.tva_ext_container {
+	float: right;
+	border-radius: 10px;
+	padding: 10px;
+	position: fixed;
+	top: 36px;
+	right: 5px;
+	height: 30px;
+	animation: fadein 1s;
+	z-index: 6001;
+}
+
+@keyframes fadein {
+	from {
+		opacity: 0;
+	}
+
+	to {
+		opacity: 1;
+	}
+}
+
+.tva_ext_spinner {
+	float: left;
+	margin: 0px;
+	width: 24px;
+	height: auto;
+	min-width: 24px;
+	min-height: 24px;
+	vertical-align: middle;
+	position: relative;
+	padding: 3px;
+}
+
+.tva-react-spinner-wrapper {
+	display: inline-flex;
+	float: right;
+}
+
+.tva_ext_text_box {
+	display: table;
+	height: 24px;
+	padding: 3px;
+	padding-left: 10px;
+	float: left;
+}
+
+.tva_ext_text {
+	display: table-cell;
+	text-align: center;
+	vertical-align: middle;
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 14px;
+	margin: 0;
+}
+
+.tva_hide {
+	visibility: hidden;
+	opacity: 0;
+	transition: visibility 0s 0.5s, opacity 0.5s linear;
+}
+
+@keyframes spinner {
+	to {
+		transform: rotate(360deg);
+	}
+}
+
+.tva_spinner {
+	float: left;
+	min-width: 24px;
+	min-height: 24px;
+}
+
+.tva_spinner:after {
+	content: 'Loading…';
+	position: absolute;
+	left: 50%;
+	top: 50%;
+	width: 16px;
+	height: 16px;
+	margin-top: -10px;
+	margin-left: -10px;
+}
+
+.tva_spinner:not(:required):after {
+	content: '';
+	border-radius: 50%;
+	border: 3px solid transparent;
+	border-top-color: #8DBAFF;
+	border-left-color: #8DBAFF;
+	border-right-color: #8DBAFF;
+	border-bottom-color: #FFFFFF;
+	animation: spinner .6s linear infinite;
+	-webkit-animation: spinner .6s linear infinite;
+}
+
+.tva-download-icon:hover .r-13gxpu9 {
+	color: rgba(29,161,242,1.00);
+}
+.tva-download-icon:hover .r-1niwhzg {
+	background-color: rgba(29,155,240,0.1);
+}
+.tva-download-icon:active .r-1niwhzg {
+	background-color: rgba(29,155,240,0.2);
+}
+
+/* New X web app (x-web): hide the "views" action when the option is enabled.
+   This is done purely with CSS so React's DOM is never mutated. */
+html.tma-hide-view-count [role="group"] > [data-engagement-action="generic"] {
+	display: none !important;
+}
+
+/* New X web app: GIF conversion progress pill. */
+.tva_xweb_progress {
+	position: fixed;
+	top: 48px;
+	inset-inline-end: 16px;
+	z-index: 2147483647;
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	float: none;
+	padding: 8px 12px;
+	border-radius: 9999px;
+	background: rgba(0, 0, 0, 0.82);
+	color: #fff;
+	font: 13px/1.2 Arial, Helvetica, sans-serif;
+	box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.tva_xweb_spinner {
+	width: 16px;
+	height: 16px;
+	border-radius: 50%;
+	border: 2px solid rgba(255, 255, 255, 0.25);
+	border-top-color: #8DBAFF;
+	border-left-color: #8DBAFF;
+	border-right-color: #8DBAFF;
+	animation: spinner .6s linear infinite;
+	-webkit-animation: spinner .6s linear infinite;
+}
